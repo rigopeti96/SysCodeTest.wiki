@@ -13,12 +13,12 @@ Request body:
 }
 ```
 
-### Read: 
+### Read 
 /api/student/getStudents
 
 No request body is required.
 
-### Update: 
+### Update
 /api/student/modifyStudent
 
 Request body:
@@ -38,7 +38,7 @@ Status message if the modification was successful:
 "Save was successful!"
 ```
 
-### Delete: 
+### Delete 
 /api/student/deleteStudent
 
 Request body:
