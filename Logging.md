@@ -1,0 +1,2 @@
+There was a subtask to create logs. The task description did not descript if the logs should be written in a logfile.
+It works in that way. From the start to the end all the logs get in a logfile (*student.log* in the root directory)
