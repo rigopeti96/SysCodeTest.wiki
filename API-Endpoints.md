@@ -16,7 +16,8 @@ Request body:
 ### Read 
 /api/student/getStudents
 
-No request body is required.
+No request body is required. 
+**NOTE:** the response is going to be a JSONArray contains the students order by the students' full name
 
 ### Update
 /api/student/modifyStudent
